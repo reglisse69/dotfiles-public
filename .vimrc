@@ -1,3 +1,12 @@
+set nocompatible
+
+set ttimeout
+set ttimeoutlen=100
+
+if $TERM =~# '256color'
+  set termguicolors
+endif
+
 set mouse=
 syntax on
 set nocompatible
@@ -50,5 +59,8 @@ match ExtraWhitespace /\s\+$/
 
 set showmatch       " Fait brièvement sauter le curseur sur la parenthèse ouvrante
 set matchtime=2     " Durée du saut en dixièmes de seconde (ici 0.2s)
+
+nnoremap <silent> <Esc><Esc> :nohlsearch<CR>
+
 
 
